@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T13:07:19.619250+00:00",
+  "generated_at": "2026-12-11T08:54:40.705275+00:00",
   "results": [
     {
       "name": "USGS NWIS (Water Services - Instantaneous Values)",
-      "checked_at": "2026-12-10T13:07:05.917899+00:00",
+      "checked_at": "2026-12-11T08:54:22.579996+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -11,7 +11,7 @@
     },
     {
       "name": "GBIF (Global Biodiversity Information Facility) - Occurrence Search",
-      "checked_at": "2026-12-10T13:07:16.042549+00:00",
+      "checked_at": "2026-12-11T08:54:33.860079+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -19,7 +19,7 @@
     },
     {
       "name": "EPA Water Quality Portal (WQP) - Station Search",
-      "checked_at": "2026-12-10T13:07:17.574358+00:00",
+      "checked_at": "2026-12-11T08:54:35.470235+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -27,7 +27,7 @@
     },
     {
       "name": "ESA WorldCover (via Microsoft Planetary Computer STAC)",
-      "checked_at": "2026-12-10T13:07:18.641494+00:00",
+      "checked_at": "2026-12-11T08:54:39.976121+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Global Forest Watch - Data API dataset listing",
-      "checked_at": "2026-12-10T13:07:18.961620+00:00",
+      "checked_at": "2026-12-11T08:54:40.158650+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
