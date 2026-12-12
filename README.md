@@ -81,11 +81,11 @@ python monitor.py --update-baseline
 ## Current Dataset Health
 
 <!-- STATUS_TABLE_START -->
-_Last checked: 2026-12-11T08:54:40.705275+00:00_
+_Last checked: 2026-12-12T05:10:19.162779+00:00_
 
 | Dataset | Status | Broken API | Schema Change | Stale | Detail |
 |---|---|---|---|---|---|
-| USGS NWIS (Water Services - Instantaneous Values) | 🟢 OK | — | — | — | — |
+| USGS NWIS (Water Services - Instantaneous Values) | 🔴 ISSUE | ❌ | — | — | Request failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) |
 | GBIF (Global Biodiversity Information Facility) - Occurrence Search | 🟢 OK | — | — | — | — |
 | EPA Water Quality Portal (WQP) - Station Search | 🟢 OK | — | — | — | — |
 | ESA WorldCover (via Microsoft Planetary Computer STAC) | 🟢 OK | — | — | — | — |
