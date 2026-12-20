@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-19T20:54:02.431588+00:00",
+  "generated_at": "2026-12-20T03:45:27.213897+00:00",
   "results": [
     {
       "name": "USGS NWIS (Water Services - Instantaneous Values)",
-      "checked_at": "2026-12-19T20:53:46.027180+00:00",
-      "broken_api": false,
+      "checked_at": "2026-12-20T03:45:01.827317+00:00",
+      "broken_api": true,
       "schema_change": false,
       "stale": false,
-      "detail": ""
+      "detail": "Request failed: HTTPSConnectionPool(host='waterservices.usgs.gov', port=443): Read timed out. (read timeout=20)"
     },
     {
       "name": "GBIF (Global Biodiversity Information Facility) - Occurrence Search",
-      "checked_at": "2026-12-19T20:53:50.282255+00:00",
-      "broken_api": false,
+      "checked_at": "2026-12-20T03:45:23.932722+00:00",
+      "broken_api": true,
       "schema_change": false,
       "stale": false,
-      "detail": ""
+      "detail": "Request failed: 429 Client Error: Too Many Requests for url: https://api.gbif.org/v1/occurrence/search?limit=1&offset=0"
     },
     {
       "name": "EPA Water Quality Portal (WQP) - Station Search",
-      "checked_at": "2026-12-19T20:53:51.879368+00:00",
-      "broken_api": false,
+      "checked_at": "2026-12-20T03:45:24.464657+00:00",
+      "broken_api": true,
       "schema_change": false,
       "stale": false,
-      "detail": ""
+      "detail": "Request failed: HTTPSConnectionPool(host='www.waterqualitydata.us', port=443): Max retries exceeded with url: /data/Station/search?statecode=US%3A24&mimeType=csv&providers=NWIS (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.waterqualitydata.us'. (_ssl.c:1011)\")))"
     },
     {
       "name": "ESA WorldCover (via Microsoft Planetary Computer STAC)",
-      "checked_at": "2026-12-19T20:54:01.471173+00:00",
+      "checked_at": "2026-12-20T03:45:26.128044+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Global Forest Watch - Data API dataset listing",
-      "checked_at": "2026-12-19T20:54:01.672366+00:00",
+      "checked_at": "2026-12-20T03:45:26.475011+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
