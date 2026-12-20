@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T11:40:36.368013+00:00",
+  "generated_at": "2026-12-20T16:51:56.463604+00:00",
   "results": [
     {
       "name": "USGS NWIS (Water Services - Instantaneous Values)",
-      "checked_at": "2026-12-20T11:40:28.344782+00:00",
+      "checked_at": "2026-12-20T16:51:45.040542+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -11,7 +11,7 @@
     },
     {
       "name": "GBIF (Global Biodiversity Information Facility) - Occurrence Search",
-      "checked_at": "2026-12-20T11:40:33.761584+00:00",
+      "checked_at": "2026-12-20T16:51:49.351231+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -19,15 +19,15 @@
     },
     {
       "name": "EPA Water Quality Portal (WQP) - Station Search",
-      "checked_at": "2026-12-20T11:40:35.520914+00:00",
-      "broken_api": true,
+      "checked_at": "2026-12-20T16:51:50.695045+00:00",
+      "broken_api": false,
       "schema_change": false,
       "stale": false,
-      "detail": "Request failed: HTTPSConnectionPool(host='www.waterqualitydata.us', port=443): Max retries exceeded with url: /data/Station/search?statecode=US%3A24&mimeType=csv&providers=NWIS (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.waterqualitydata.us'. (_ssl.c:1011)\")))"
+      "detail": ""
     },
     {
       "name": "ESA WorldCover (via Microsoft Planetary Computer STAC)",
-      "checked_at": "2026-12-20T11:40:35.722223+00:00",
+      "checked_at": "2026-12-20T16:51:55.475333+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Global Forest Watch - Data API dataset listing",
-      "checked_at": "2026-12-20T11:40:35.861107+00:00",
+      "checked_at": "2026-12-20T16:51:55.918798+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
