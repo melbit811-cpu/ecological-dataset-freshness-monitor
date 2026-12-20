@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-20T03:45:27.213897+00:00",
+  "generated_at": "2026-12-20T11:40:36.368013+00:00",
   "results": [
     {
       "name": "USGS NWIS (Water Services - Instantaneous Values)",
-      "checked_at": "2026-12-20T03:45:01.827317+00:00",
-      "broken_api": true,
+      "checked_at": "2026-12-20T11:40:28.344782+00:00",
+      "broken_api": false,
       "schema_change": false,
       "stale": false,
-      "detail": "Request failed: HTTPSConnectionPool(host='waterservices.usgs.gov', port=443): Read timed out. (read timeout=20)"
+      "detail": ""
     },
     {
       "name": "GBIF (Global Biodiversity Information Facility) - Occurrence Search",
-      "checked_at": "2026-12-20T03:45:23.932722+00:00",
-      "broken_api": true,
+      "checked_at": "2026-12-20T11:40:33.761584+00:00",
+      "broken_api": false,
       "schema_change": false,
       "stale": false,
-      "detail": "Request failed: 429 Client Error: Too Many Requests for url: https://api.gbif.org/v1/occurrence/search?limit=1&offset=0"
+      "detail": ""
     },
     {
       "name": "EPA Water Quality Portal (WQP) - Station Search",
-      "checked_at": "2026-12-20T03:45:24.464657+00:00",
+      "checked_at": "2026-12-20T11:40:35.520914+00:00",
       "broken_api": true,
       "schema_change": false,
       "stale": false,
@@ -27,7 +27,7 @@
     },
     {
       "name": "ESA WorldCover (via Microsoft Planetary Computer STAC)",
-      "checked_at": "2026-12-20T03:45:26.128044+00:00",
+      "checked_at": "2026-12-20T11:40:35.722223+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Global Forest Watch - Data API dataset listing",
-      "checked_at": "2026-12-20T03:45:26.475011+00:00",
+      "checked_at": "2026-12-20T11:40:35.861107+00:00",
       "broken_api": false,
       "schema_change": false,
       "stale": false,
